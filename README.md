@@ -11,10 +11,41 @@ Where do sales and profit come from, and where is profit being lost?
 ## Tools
 Power BI Desktop, Power Query, DAX
 
-## Process
-1. **Data cleaning:** checked data types, dates, errors, missing values and duplicate rows (none found); formatted text columns.
-2. **Data model:** star schema with `Fact_Orders` and Customer, Product, Date and Geography dimensions.
-3. **DAX measures:** Total Sales, Total Profit, Total Orders, Total Quantity, Total Customers, Profit Margin %, Average Revenue per Customer.
+## How I built it
+
+### 1. Data cleaning (Power Query)
+- Checked and corrected data types, including date columns
+- Checked for missing values and errors
+- Checked for duplicate rows (none found)
+- Cleaned and formatted text columns
+
+### 2. Geography dimension
+- Referenced `Fact_Orders` and renamed the query `Dim_Geography`
+- Kept City, State, Country, Region, Market and Postal Code
+- Combined these columns into a unique `GeographyKey`
+- Removed duplicate rows
+- Created the same `GeographyKey` in `Fact_Orders`
+
+City names can repeat across states and countries, so City alone
+could not be used as the key.
+
+### 3. Date dimension
+- Referenced `Fact_Orders` and kept Order Date
+- Removed duplicate dates and renamed the column `Date`
+- Added Year, Quarter, Month Number, Month Name, Day and Day Name
+
+### 4. Customer and Product dimensions
+- Referenced `Fact_Orders`, kept the relevant columns and removed duplicates
+
+### 5. Data model
+- Star schema with `Fact_Orders` in the centre
+- One-to-many relationships with single-direction filtering
+- Order Date is used for the active date relationship, because the
+  focus is when customers placed orders
+
+### 6. DAX and dashboards
+- Created measures in a separate Measures table
+- Built four dashboards
 
 ![Data model](data_model.png)
 
