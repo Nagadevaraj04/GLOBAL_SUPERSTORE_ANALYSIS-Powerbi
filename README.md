@@ -20,13 +20,13 @@ Power BI Desktop, Power Query, DAX
 
 ## Dashboards
 ### Sales Overview
-![Sales Overview](images/sales_overview.png)
+![Sales Overview](sales_overview.png)
 ### Product & Category Analysis
-![Product and Category](images/product_category.png)
+![Product and Category](product_category.png)
 ### Customer Analysis
-![Customer Analysis](images/customer.png)
+![Customer Analysis](customer.png)
 ### Geography Analysis
-![Geography Analysis](images/geography.png)
+![Geography Analysis](geography.png)
 
 ## Key insights
 - Total sales $12.64M, profit $1.47M, margin 11.61%.
