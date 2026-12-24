@@ -43,9 +43,23 @@ could not be used as the key.
 - Order Date is used for the active date relationship, because the
   focus is when customers placed orders
 
-### 6. DAX and dashboards
-- Created measures in a separate Measures table
-- Built four dashboards
+### 6. DAX measures
+Created in a separate Measures table.
+
+| Measure | DAX formula |
+|---|---|
+| Total Sales | `SUM(Fact_Orders[Sales])` |
+| Total Profit | `SUM(Fact_Orders[Profit])` |
+| Total Orders | `DISTINCTCOUNT(Fact_Orders[Order ID])` |
+| Total Quantity | `SUM(Fact_Orders[Quantity])` |
+| Total Customers | `DISTINCTCOUNT(Fact_Orders[Customer ID])` |
+| Total Products | `DISTINCTCOUNT(Fact_Orders[Product ID])` |
+| Profit Margin % | `DIVIDE([Total Profit], [Total Sales], 0)` |
+| Average Revenue per Customer | `DIVIDE([Total Sales], [Total Customers], 0)` |
+
+### 7. Dashboards
+Built four dashboards: Sales Overview, Product & Category,
+Customer and Geography.
 
 ![Data model](data_model.png)
 
