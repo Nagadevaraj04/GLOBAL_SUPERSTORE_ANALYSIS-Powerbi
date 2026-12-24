@@ -60,6 +60,9 @@ Created in a separate Measures table.
 ### 7. Dashboards
 Built four dashboards: Sales Overview, Product & Category,
 Customer and Geography.
+The Monthly Sales Trend chart uses a date hierarchy
+(Year > Quarter > Month > Day), so you can drill up and down.
+The screenshot shows the month level.
 
 ![Data model](data_model.png)
 
