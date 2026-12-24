@@ -16,7 +16,7 @@ Power BI Desktop, Power Query, DAX
 2. **Data model:** star schema with `Fact_Orders` and Customer, Product, Date and Geography dimensions.
 3. **DAX measures:** Total Sales, Total Profit, Total Orders, Total Quantity, Total Customers, Profit Margin %, Average Revenue per Customer.
 
-![Data model](images/data_model.png)
+![Data model](data_model.png)
 
 ## Dashboards
 ### Sales Overview
