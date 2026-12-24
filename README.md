@@ -40,8 +40,9 @@ could not be used as the key.
 ### 5. Data model
 - Star schema with `Fact_Orders` in the centre
 - One-to-many relationships with single-direction filtering
-- Order Date is used for the active date relationship, because the
-  focus is when customers placed orders
+- Order Date is used for the active date relationship
+
+![Data model](data_model.png)
 
 ### 6. DAX measures
 Created in a separate Measures table.
@@ -64,9 +65,6 @@ The Monthly Sales Trend chart uses a date hierarchy
 (Year > Quarter > Month > Day), so you can drill up and down.
 The screenshot shows the month level.
 
-![Data model](data_model.png)
-
-## Dashboards
 ### Sales Overview
 ![Sales Overview](sales_overview.png)
 ### Product & Category Analysis
