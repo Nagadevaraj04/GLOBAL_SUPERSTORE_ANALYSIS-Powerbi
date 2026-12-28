@@ -3,7 +3,32 @@
 A Power BI project that analyses sales, profit, customers, products and geography for a global retail store (2011–2014).
 
 ## Business problem
-Where do sales and profit come from, and where is profit being lost?
+Global Superstore sells Technology, Furniture and Office Supplies
+across global markets. Management needs a clear view of where sales
+and profit come from, and where profit is being lost.
+
+This project answers:
+
+**Sales overview**
+- What are the total sales, profit, orders and profit margin?
+- How do sales change across the months?
+- Which regions lead in sales?
+- Which ship mode is used most?
+
+**Products**
+- Which categories have the highest sales and profit margin?
+- Which sub-categories earn the most profit?
+- What are the top and bottom 5 products by sales?
+
+**Customers**
+- Who are the top 5 customers by sales?
+- Which segment brings the most sales?
+- What is the average revenue per customer?
+- Which countries have the most customers?
+
+**Geography**
+- Which states have the highest and lowest sales?
+- Which markets earn the most profit?
 
 ## Dataset
 [Global Super Store Dataset (Kaggle)](https://www.kaggle.com/datasets/apoorvaappz/global-super-store-dataset): 51,290 rows.
@@ -14,10 +39,14 @@ Power BI Desktop, Power Query, DAX
 ## How I built it
 
 ### 1. Data cleaning (Power Query)
-- Checked and corrected data types, including date columns
-- Checked for missing values and errors
-- Checked for duplicate rows (none found)
-- Cleaned and formatted text columns
+| Step | What I did |
+|---|---|
+| Data types | Checked and corrected number, text and date columns |
+| Dates | Verified Order Date and Ship Date |
+| Missing values | Postal Code is blank for many rows; these rows were kept |
+| Duplicates | Checked for duplicate rows; none were found |
+| Text | Cleaned and formatted text columns |
+| Repeated IDs | Kept repeated Customer and Product IDs in the fact table, as they represent separate purchases |
 
 ### 2. Geography dimension
 - Referenced `Fact_Orders` and renamed the query `Dim_Geography`
