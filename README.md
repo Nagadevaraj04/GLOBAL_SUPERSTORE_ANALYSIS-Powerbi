@@ -39,14 +39,13 @@ Power BI Desktop, Power Query, DAX
 ## How I built it
 
 ### 1. Data cleaning (Power Query)
-| Step | What I did |
-|---|---|
-| Data types | Checked and corrected number, text and date columns |
-| Dates | Verified Order Date and Ship Date |
-| Missing values | Postal Code is blank for many rows; these rows were kept |
-| Duplicates | Checked for duplicate rows; none were found |
-| Text | Cleaned and formatted text columns |
-| Repeated IDs | Kept repeated Customer and Product IDs in the fact table, as they represent separate purchases |
+- Checked and corrected number, text and date data types
+- Checked for missing values: Postal Code is blank in 41,296 rows, and these rows were kept
+- Checked the raw data for duplicate rows and found none
+- Cleaned and formatted text columns
+- Created dimension tables by referencing Fact_Orders and removed repeated entries in them
+- Combined six location columns into a unique GeographyKey
+- Added Year, Quarter, Month and Day columns to the date table
 
 ### 2. Geography dimension
 - Referenced `Fact_Orders` and renamed the query `Dim_Geography`
